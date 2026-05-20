@@ -1,0 +1,6 @@
+haystack-ai
+pinecone-haystack
+docling
+docling-haystack
+python-dotenv
+python-telegram-bot
